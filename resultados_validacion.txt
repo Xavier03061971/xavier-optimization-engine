@@ -1,0 +1,9 @@
+XAVIER VALIDATION SUMMARY
+
+v37 gana: 0
+v44 gana: 10
+Empates: 0
+
+Conclusión:
+v44 queda validada y lista para congelar.
+v37 queda como baseline oficial.
